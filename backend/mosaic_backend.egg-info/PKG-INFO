@@ -1,0 +1,19 @@
+Metadata-Version: 2.4
+Name: mosaic-backend
+Version: 0.1.0
+Summary: Backend API for Mosaic manufacturing AI platform
+Requires-Python: >=3.9
+Requires-Dist: fastapi<1.0.0,>=0.115.0
+Requires-Dist: uvicorn[standard]<1.0.0,>=0.30.0
+Requires-Dist: pydantic<3.0.0,>=2.7.0
+Requires-Dist: pydantic-settings<3.0.0,>=2.2.1
+Requires-Dist: sqlalchemy<3.0.0,>=2.0.30
+Requires-Dist: psycopg[binary]<4.0.0,>=3.1.19
+Requires-Dist: alembic<2.0.0,>=1.13.2
+Requires-Dist: celery<6.0.0,>=5.4.0
+Requires-Dist: redis<6.0.0,>=5.0.4
+Requires-Dist: python-multipart<1.0.0,>=0.0.9
+Requires-Dist: pypdf<6.0.0,>=5.1.0
+Provides-Extra: dev
+Requires-Dist: pytest<9.0.0,>=8.2.0; extra == "dev"
+Requires-Dist: httpx<1.0.0,>=0.27.0; extra == "dev"

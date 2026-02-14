@@ -93,6 +93,13 @@ curl -X POST http://localhost:8000/v1/approvals/<approval_id>/decide \
   -d '{"decided_by":"<user_id>","decision":"approve","note":"Looks good."}'
 ```
 
+One-command local E2E script (ingest -> analyze -> quote -> approval):
+
+```bash
+cd /Users/joeldaniel/Downloads/mosaic
+./scripts/run_quote_e2e.sh
+```
+
 Additional DB-backed list/detail APIs:
 
 - `GET /v1/rfqs?tenant_id=...`
@@ -101,6 +108,26 @@ Additional DB-backed list/detail APIs:
 - `GET /v1/quotes/{quote_id}`
 - `GET /v1/approvals?tenant_id=...`
 - `GET /v1/approvals/{approval_id}`
+
+## Web Quoting Flow (UI)
+
+1. Start backend + frontend:
+
+```bash
+cd /Users/joeldaniel/Downloads/mosaic/backend
+source .venv/bin/activate
+alembic upgrade head
+uvicorn app.main:app --reload --port 8000
+```
+
+```bash
+cd /Users/joeldaniel/Downloads/mosaic/frontend
+npm run dev
+```
+
+2. Open `http://localhost:3000`.
+3. In **Quoting Flow UI**, click **Seed Demo Context** (calls `POST /v1/dev/seed-demo`).
+4. Select an RFQ file and click **Run Full Flow**.
 
 ## Next Build Priorities
 

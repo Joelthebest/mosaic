@@ -1,12 +1,13 @@
 import { MetricCard } from "@/components/metric-card";
 import { ModuleCard } from "@/components/module-card";
+import { QuotingFlow } from "@/components/quoting-flow";
 
 const moduleCards = [
   {
     name: "Quoting",
-    status: "Scaffolded" as const,
-    summary: "RFQ ingest, AI draft quote generation, and approval submission endpoint.",
-    endpoint: "POST /v1/quotes/draft"
+    status: "In Progress" as const,
+    summary: "Web UI now runs ingest, analysis, quote draft, and approval decisions end-to-end.",
+    endpoint: "POST /v1/rfqs/ingest -> POST /v1/approvals/{id}/decide"
   },
   {
     name: "Inventory",
@@ -55,11 +56,12 @@ export default function Home() {
 
         <section className="status-row">
           <span className="status-chip">Tenant isolation: modeled</span>
-          <span className="status-chip">Audit events: scaffolded</span>
-          <span className="status-chip warn">Connectors and persistence logic pending</span>
+          <span className="status-chip">Audit events: active for quote actions</span>
+          <span className="status-chip warn">Auth and external connectors pending</span>
         </section>
+
+        <QuotingFlow />
       </div>
     </main>
   );
 }
-

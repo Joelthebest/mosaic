@@ -1,0 +1,31 @@
+REQUEST FOR QUOTE (RFQ)
+RFQ No: RFQ-2026-0214-A
+Date: 2026-02-14
+Customer: AeroFab Dynamics
+Buyer Contact: procurement@aerofab.example
+
+Program: UAV Flight Control Housing
+Required Delivery: 2026-03-10
+Incoterms: FCA
+Quote Validity: 30 days
+
+PART: AX-4412 MATERIAL: ALUMINUM 7075 QTY: 120 TOL: 0.05 mm
+Description: Bracket, milled body with tapped M6 thread and chamfered edges.
+Finish: clear anodize.
+
+PART: TI-9920 MATERIAL: TITANIUM GRADE 5 QTY: 18 TOL: 0.02 mm
+Description: High-load arm requiring 5-axis contour machining and tight tolerance bores.
+Finish: passivation.
+
+PART: SS-7781 MATERIAL: STAINLESS STEEL 304 QTY: 60 TOL: 0.10 mm
+Description: Sensor mount plate with precision hole pattern and edge grind.
+Finish: deburr + surface finish Ra 1.6.
+
+PROCESS NOTES
+- Supplier to confirm fixture strategy and critical dimension control plan.
+- Include inspection report for first article and final lot.
+- Preferred operations include thread milling, anodize, and final grind where needed.
+
+COMMERCIAL NOTES
+- Include unit price, tooling/setup cost, and lead time by part number.
+- Include expedited option pricing.
